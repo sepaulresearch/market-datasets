@@ -141,12 +141,10 @@ If you use these datasets in academic publications, working papers, or empirical
 
 This dataset collection is released under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license. See [`LICENSE`](LICENSE) for full terms.
 
----
-
-This dataset collection is released under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license. See [`LICENSE`](LICENSE) for full terms.
-
 > **Scope & Release Policy:** This repository provides static historical snapshots only on an ad-hoc schedule for non-commercial empirical research. Sepaul Research does not offer ongoing live feeds, real-time updates, or commercial redistribution licenses.
 
 <p align="center">
   <sub>&copy; 2026 Sepaul Research &middot; Department of Quantitative Research &amp; Modeling &middot; Brasília, DF, Brazil</sub>
 </p>
+
+---
