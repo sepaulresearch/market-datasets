@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://sepaulresearch.com"><img src="https://img.shields.io/badge/Official%20Portal-sepaulresearch.com-0066cc?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sepaul Research Portal"></a>
   <a href="https://orcid.org/0009-0005-9817-2488"><img src="https://img.shields.io/badge/ORCID-0009--0005--9817--2488-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=for-the-badge" alt="License: CC BY-NC 4.0"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?style=for-the-badge" alt="License: CC BY-NC 4.0"></a>
 </p>
 
 ---
@@ -142,6 +142,10 @@ If you use these datasets in academic publications, working papers, or empirical
 This dataset collection is released under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license. See [`LICENSE`](LICENSE) for full terms.
 
 ---
+
+This dataset collection is released under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license. See [`LICENSE`](LICENSE) for full terms.
+
+> **Scope & Release Policy:** This repository provides static historical snapshots only on an ad-hoc schedule for non-commercial empirical research. Sepaul Research does not offer ongoing live feeds, real-time updates, or commercial redistribution licenses.
 
 <p align="center">
   <sub>&copy; 2026 Sepaul Research &middot; Department of Quantitative Research &amp; Modeling &middot; Brasília, DF, Brazil</sub>
