@@ -139,7 +139,7 @@ If you use these datasets in academic publications, working papers, or empirical
 
 ## License
 
-This dataset collection is released under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license. See [`LICENSE`](LICENSE) for full terms.
+This dataset collection is released under the **Creative Commons Attribution 4.0 International (CC BY-NC 4.0)** license. See [`LICENSE`](LICENSE) for full terms.
 
 ---
 
